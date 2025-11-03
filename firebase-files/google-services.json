@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "525099922915",
+    "project_id": "predictide2025",
+    "storage_bucket": "predictide2025.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:525099922915:android:d937aa37ea8f5ec3445cd6",
+        "android_client_info": {
+          "package_name": "com.athirah.predictide"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDOiUptF7chl-0Kq92soU-TmA8xUpuEvnM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
